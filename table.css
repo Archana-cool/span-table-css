@@ -1,0 +1,15 @@
+*{
+    background-color: lightslategrey;
+}
+.company{
+    background-color: bisque;
+}
+h1{
+    color: red;
+}
+table{
+    border: 5px solid darkmagenta;
+}
+.a{
+    background-color: lightcoral;
+}
